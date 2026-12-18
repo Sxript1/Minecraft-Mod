@@ -1,0 +1,18 @@
+{
+  "name": "xuanhuan-scout",
+  "private": true,
+  "type": "module",
+  "description": "Research and game-design agent for a Minecraft xuanhuan mod",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.8.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
